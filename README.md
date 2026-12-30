@@ -166,7 +166,7 @@ st_flowformer_workspace/
 ### Quick Setup
 
 ```bash
-git clone [https://github.com/sourishdey2005/ST-FlowFormer.git](https://github.com/sourishdey2005/ST-FlowFormer.git)
+git clone [https://github.com/2005/ST-FlowFormer.git](https://github.com/2005/ST-FlowFormer.git)
 cd ST-FlowFormer
 
 python -m venv .venv
